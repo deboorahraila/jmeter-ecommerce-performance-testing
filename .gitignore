@@ -1,0 +1,11 @@
+# JMeter results
+*.jtl
+*.jtl.*
+results/*
+
+# JMeter temporary files
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
